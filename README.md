@@ -1,2 +1,3 @@
-# lumina-browser-releases
-Lumina Browser - Android releases
+# Lumina Browser
+
+Android browser releases. Download the latest APK from Releases.
